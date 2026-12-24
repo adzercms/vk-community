@@ -1,5 +1,5 @@
 # adzercms/vk-community
 
-Publishes new records of the site on the wall of a VK community
+Publishes products of the shop on the wall of your VK community
 
 Read-only package repository: changes go to the monorepository https://github.com/adzercms/adzercms.
